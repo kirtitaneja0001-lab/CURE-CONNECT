@@ -1,0 +1,6 @@
+{
+  "name": "Cure Connect",
+  "description": "Clinical emergency triage, hospital discovery, tele-consults, and post-treatment recovery management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

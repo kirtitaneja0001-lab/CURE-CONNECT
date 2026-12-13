@@ -1,0 +1,98 @@
+{
+  "conditionTitle": "Post-Angioplasty & Hypertension Management",
+  "dischargeSummary": "Clinician-approved post-catheterization recovery protocol. Follow daily medication timing strictly and report any chest tightness or access-site swelling immediately.",
+  "prescribedBy": "Dr. Priya Nair",
+  "dischargeDateLabel": "Discharged 5 days ago",
+  "medications": [
+    {
+      "id": "med_clopidogrel",
+      "name": "Clopidogrel 75mg",
+      "dosage": "1 tablet",
+      "timeSlot": "MORNING",
+      "scheduledTime": "8:00 AM",
+      "mealRule": "With breakfast",
+      "isTaken": true
+    },
+    {
+      "id": "med_metoprolol_am",
+      "name": "Metoprolol 25mg",
+      "dosage": "1 tablet",
+      "timeSlot": "MORNING",
+      "scheduledTime": "8:00 AM",
+      "mealRule": "With breakfast",
+      "isTaken": true
+    },
+    {
+      "id": "med_metoprolol_pm",
+      "name": "Metoprolol 25mg",
+      "dosage": "1 tablet",
+      "timeSlot": "NIGHT",
+      "scheduledTime": "8:00 PM",
+      "mealRule": "After evening meal",
+      "isTaken": false
+    },
+    {
+      "id": "med_atorvastatin",
+      "name": "Atorvastatin 20mg",
+      "dosage": "1 tablet",
+      "timeSlot": "NIGHT",
+      "scheduledTime": "9:00 PM",
+      "mealRule": "After dinner",
+      "isTaken": false
+    }
+  ],
+  "instructions": [
+    {
+      "id": "inst_lifting",
+      "category": "Post-Op Precaution",
+      "title": "Activity & Lifting Restriction",
+      "details": "Keep radial/femoral puncture site clean and dry. Avoid pushing, pulling, or heavy lifting while arterial healing completes.",
+      "restrictionNote": "No lifting > 5 kg or steep stairs for 2 weeks",
+      "prescribedBy": "Dr. Priya Nair",
+      "prescribedDate": "5 days ago"
+    },
+    {
+      "id": "inst_diet",
+      "category": "Clinician Diet Plan",
+      "title": "Low-Sodium DASH Heart Diet",
+      "details": "Prioritize leafy greens, whole grains, lean poultry/fish, and potassium-rich fruits. Avoid processed snacks and canned soups.",
+      "restrictionNote": "Strict sodium cap: < 1,500 mg/day",
+      "prescribedBy": "Dr. Priya Nair",
+      "prescribedDate": "5 days ago"
+    },
+    {
+      "id": "inst_activity",
+      "category": "Physical Activity Plan",
+      "title": "Graduated Flat-Surface Walking",
+      "details": "Perform calm, conversational-pace walks on level indoor or park paths. Stop immediately if dizziness or chest pressure occurs.",
+      "restrictionNote": "15-minute slow flat-surface walk twice daily",
+      "prescribedBy": "Dr. Priya Nair",
+      "prescribedDate": "5 days ago"
+    }
+  ],
+  "dietRules": [
+    "Low-sodium DASH diet (<1,500 mg sodium/day)",
+    "Hydrate evenly (1.5L–2.0L water unless otherwise directed)",
+    "Zero added table salt or high-sodium sauces"
+  ],
+  "activityChecklist": [
+    {
+      "id": "act_walk_am",
+      "title": "Morning 15-min flat-surface walk",
+      "subtitle": "Slow steady pace; monitor breathing comfort",
+      "isCompleted": true
+    },
+    {
+      "id": "act_bp_check",
+      "title": "Log resting blood pressure & pulse",
+      "subtitle": "Sit quietly 5 mins prior to cuff reading",
+      "isCompleted": false
+    },
+    {
+      "id": "act_walk_pm",
+      "title": "Evening 15-min flat-surface walk",
+      "subtitle": "Avoid hills, steep stairs, or lifting > 5 kg",
+      "isCompleted": false
+    }
+  ]
+}

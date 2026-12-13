@@ -1,0 +1,32 @@
+*.iml
+
+# Android/Gradle generated files
+**/.gradle/
+**/.kotlin/
+**/build/
+**/out/
+**/.externalNativeBuild/
+**/.cxx/
+**/captures/
+
+# IDE and OS files
+.idea/
+.DS_Store
+.android-preview/
+
+# Local configuration and secrets
+**/local.properties
+**/.env
+**/.env.*
+!**/.env.example
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+*.cer
+*.crt
+
+# Local backend data and dependencies
+backend/data/db.json
+backend/node_modules/

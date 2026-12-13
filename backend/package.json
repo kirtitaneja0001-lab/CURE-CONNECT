@@ -1,0 +1,13 @@
+{
+  "name": "cure-connect-api",
+  "version": "1.0.0",
+  "description": "Reference REST API for the Cure Connect Android app (zero dependencies).",
+  "main": "server.js",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "smoke:unorouter": "node smoke-unorouter.js"
+  }
+}

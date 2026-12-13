@@ -1,0 +1,253 @@
+[
+  {
+    "id": "st_jude",
+    "name": "St. Jude Heart & Vascular Institute",
+    "shortName": "St. Jude Heart",
+    "distanceKm": 1.8,
+    "etaMinutes": 6,
+    "rating": 4.9,
+    "reviewCount": 1280,
+    "specialtyTags": [
+      "Cardiology",
+      "Cardiac Surgery",
+      "Emergency Medicine"
+    ],
+    "equipmentTags": [
+      "Cath Lab",
+      "Cardiac ICU",
+      "24/7 Emergency",
+      "ECG & Troponin"
+    ],
+    "facilities": [
+      {
+        "name": "Cath Lab",
+        "statusText": "Available",
+        "tone": "AVAILABLE"
+      },
+      {
+        "name": "Cardiac ICU",
+        "statusText": "3 Beds Open",
+        "tone": "AVAILABLE"
+      },
+      {
+        "name": "24/7 Emergency",
+        "statusText": "Available",
+        "tone": "AVAILABLE"
+      }
+    ],
+    "costBreakdown": {
+      "facilityFeeMin": 350,
+      "facilityFeeMax": 650,
+      "consultationMin": 150,
+      "consultationMax": 280,
+      "diagnosticsMin": 280,
+      "diagnosticsMax": 620,
+      "treatmentMin": 420,
+      "treatmentMax": 1250
+    },
+    "address": "410 Meridian Cardiac Plaza, Sector 14",
+    "trafficSummary": "Clear route via Central Boulevard (light traffic)",
+    "routeSteps": [
+      {
+        "instruction": "Head north on Sector 18 Main Ave toward Metro Hub",
+        "distanceLabel": "0.4 km"
+      },
+      {
+        "instruction": "Turn right onto Central Boulevard (express lane)",
+        "distanceLabel": "1.1 km"
+      },
+      {
+        "instruction": "Arrive at St. Jude Emergency Bay Entrance",
+        "distanceLabel": "0.3 km"
+      }
+    ],
+    "is24x7Emergency": true
+  },
+  {
+    "id": "metro_general",
+    "name": "Metro General Multispecialty Hospital",
+    "shortName": "Metro General",
+    "distanceKm": 3.4,
+    "etaMinutes": 11,
+    "rating": 4.7,
+    "reviewCount": 2410,
+    "specialtyTags": [
+      "Internal Medicine",
+      "Neurology",
+      "Cardiology",
+      "Trauma"
+    ],
+    "equipmentTags": [
+      "Trauma Center",
+      "MRI/CT",
+      "Cath Lab",
+      "ICU"
+    ],
+    "facilities": [
+      {
+        "name": "Trauma Center",
+        "statusText": "Available",
+        "tone": "AVAILABLE"
+      },
+      {
+        "name": "MRI/CT",
+        "statusText": "Available",
+        "tone": "AVAILABLE"
+      },
+      {
+        "name": "Cath Lab",
+        "statusText": "Busy - 45m wait",
+        "tone": "BUSY"
+      }
+    ],
+    "costBreakdown": {
+      "facilityFeeMin": 260,
+      "facilityFeeMax": 490,
+      "consultationMin": 110,
+      "consultationMax": 220,
+      "diagnosticsMin": 230,
+      "diagnosticsMax": 510,
+      "treatmentMin": 250,
+      "treatmentMax": 680
+    },
+    "address": "88 Civic Center Parkway, Downtown",
+    "trafficSummary": "Moderate flow near Civic Underpass (+2 min)",
+    "routeSteps": [
+      {
+        "instruction": "Take Sector 18 South Ramp onto Civic Parkway",
+        "distanceLabel": "1.6 km"
+      },
+      {
+        "instruction": "Continue straight past Metro Station Square",
+        "distanceLabel": "1.3 km"
+      },
+      {
+        "instruction": "Enter Metro General Ambulance & ER Gate B",
+        "distanceLabel": "0.5 km"
+      }
+    ],
+    "is24x7Emergency": true
+  },
+  {
+    "id": "apex_ortho",
+    "name": "Apex Ortho & Neuro Care",
+    "shortName": "Apex Ortho & Neuro",
+    "distanceKm": 4.9,
+    "etaMinutes": 15,
+    "rating": 4.8,
+    "reviewCount": 960,
+    "specialtyTags": [
+      "Orthopedics",
+      "Neurology",
+      "Trauma Surgery"
+    ],
+    "equipmentTags": [
+      "Orthopedic Surgery",
+      "3T MRI",
+      "Digital X-Ray"
+    ],
+    "facilities": [
+      {
+        "name": "Orthopedic Surgery",
+        "statusText": "Available",
+        "tone": "AVAILABLE"
+      },
+      {
+        "name": "3T MRI",
+        "statusText": "Available",
+        "tone": "AVAILABLE"
+      },
+      {
+        "name": "Cath Lab",
+        "statusText": "Not Available",
+        "tone": "UNAVAILABLE"
+      }
+    ],
+    "costBreakdown": {
+      "facilityFeeMin": 220,
+      "facilityFeeMax": 410,
+      "consultationMin": 120,
+      "consultationMax": 240,
+      "diagnosticsMin": 180,
+      "diagnosticsMax": 450,
+      "treatmentMin": 180,
+      "treatmentMax": 500
+    },
+    "address": "190 Westcrest Spine & Joint Way",
+    "trafficSummary": "Steady traffic along Westcrest Arterial",
+    "routeSteps": [
+      {
+        "instruction": "Exit Sector 18 West toward Arterial Ring Road",
+        "distanceLabel": "2.0 km"
+      },
+      {
+        "instruction": "Merge onto Westcrest Arterial for 2.4 km",
+        "distanceLabel": "2.4 km"
+      },
+      {
+        "instruction": "Turn left into Apex Trauma & Ortho Drop-off",
+        "distanceLabel": "0.5 km"
+      }
+    ],
+    "is24x7Emergency": true
+  },
+  {
+    "id": "citywest_clinic",
+    "name": "CityWest Community Clinic",
+    "shortName": "CityWest Clinic",
+    "distanceKm": 1.1,
+    "etaMinutes": 4,
+    "rating": 4.5,
+    "reviewCount": 615,
+    "specialtyTags": [
+      "General Medicine",
+      "Urgent Care",
+      "Primary Care"
+    ],
+    "equipmentTags": [
+      "Urgent Care",
+      "Basic X-Ray",
+      "IV Hydration"
+    ],
+    "facilities": [
+      {
+        "name": "Urgent Care",
+        "statusText": "Available",
+        "tone": "AVAILABLE"
+      },
+      {
+        "name": "Basic X-Ray",
+        "statusText": "Available",
+        "tone": "AVAILABLE"
+      },
+      {
+        "name": "ICU",
+        "statusText": "Not Available",
+        "tone": "UNAVAILABLE"
+      }
+    ],
+    "costBreakdown": {
+      "facilityFeeMin": 55,
+      "facilityFeeMax": 120,
+      "consultationMin": 35,
+      "consultationMax": 80,
+      "diagnosticsMin": 30,
+      "diagnosticsMax": 100,
+      "treatmentMin": 30,
+      "treatmentMax": 100
+    },
+    "address": "24 Maple Street, CityWest",
+    "trafficSummary": "Clear local streets (4 mins)",
+    "routeSteps": [
+      {
+        "instruction": "Walk or drive west on Sector 18 Crossroad",
+        "distanceLabel": "0.6 km"
+      },
+      {
+        "instruction": "Turn right onto Maple Street",
+        "distanceLabel": "0.5 km"
+      }
+    ],
+    "is24x7Emergency": false
+  }
+]

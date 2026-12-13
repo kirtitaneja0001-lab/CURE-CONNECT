@@ -1,0 +1,27 @@
+{
+  "query": "Suspected heart pain / chest tightness",
+  "isRedFlag": true,
+  "redFlagHeadline": "IMMEDIATE EMERGENCY ALERT — CALL 911 / 112 NOW",
+  "redFlagGuidance": "Chest pain or tightness can indicate an acute cardiac event. Call local emergency services (911 / 112) immediately. Do NOT drive yourself. While waiting, sit upright and stay calm.",
+  "isSimulatedFallback": false,
+  "urgency": "EMERGENCY_RED_FLAG",
+  "detectedSpecialty": "Cardiology",
+  "requiredEquipment": [
+    "Cath Lab",
+    "Cardiac ICU",
+    "24/7 Emergency"
+  ],
+  "clinicalSummary": "Red-flag cardiac symptoms detected. Prioritizing nearby facilities with an immediately available Cath Lab and Cardiac ICU beds.",
+  "rankedHospitalIds": [
+    "st_jude",
+    "metro_general",
+    "apex_ortho",
+    "citywest_clinic"
+  ],
+  "matchReasons": {
+    "st_jude": "Best Match: Cath Lab Available + 3 Cardiac ICU Beds (6 mins)",
+    "metro_general": "24/7 Trauma & ICU, but Cath Lab has 45m wait",
+    "apex_ortho": "No Cath Lab on site — not recommended for chest pain",
+    "citywest_clinic": "Urgent Care only — no ICU or Cath Lab"
+  }
+}
